@@ -10,7 +10,7 @@ window.GAME_DATA = {
     { title: "Alchimiste du Pipeline",    power: "Transforme un push en déploiement en moins de deux minutes." },
     { title: "Chamane du DNS",            power: "Sait que c'est toujours le DNS. Même quand ce n'est pas le DNS." },
     { title: "Archiviste des Logs",       power: "Retrouve l'erreur dans 4 Go de journaux avec un seul grep." },
-    { title: "Chasseur de Latence",       power: "Gagne 3 ms sur un ping et en parle pendant une semaine." },
+    { title: "Chasseur de  Latence",       power: "Gagne 3 ms sur un ping et en parle pendant une semaine." },
     { title: "Sentinelle du Monitoring",  power: "Reçoit l'alerte avant que le serveur ne tombe." },
     { title: "Oracle des Backups",        power: "A testé la restauration. Pas seulement la sauvegarde." },
     { title: "Pilote du Kubernetes",      power: "Redémarre un pod sans réveiller tout le cluster." },
